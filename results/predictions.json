@@ -1,0 +1,566 @@
+[
+  {
+    "receipt": "bill1.png",
+    "raw": "{\n  \"vendor\": \"ABC Supermarket\",\n  \"date\": \"2026-12-01\",\n  \"receipt_number\": \"DEMO-001\",\n  \"currency\": \"INR\",\n  \"items\": [\n    {\n      \"name\": \"Milk\",\n      \"quantity\": 2,\n      \"unit_price\": 30.0,\n      \"amount\": 60.0\n    },\n    {\n      \"name\": \"Bread\",\n      \"quantity\": 1,\n      \"unit_price\": 40.0,\n      \"amount\": 40.0\n    }\n  ],\n  \"subtotal\": 100.0,\n  \"tax\": null,\n  \"discount\": null,\n  \"total\": 100.0\n}",
+    "normalized": {
+      "vendor": "ABC Supermarket",
+      "date": "2026-12-01",
+      "receipt_number": "DEMO-001",
+      "currency": "INR",
+      "items": [
+        {
+          "name": "Milk",
+          "quantity": 2.0,
+          "unit_price": 30.0,
+          "amount": 60.0
+        },
+        {
+          "name": "Bread",
+          "quantity": 1.0,
+          "unit_price": 40.0,
+          "amount": 40.0
+        }
+      ],
+      "subtotal": 100.0,
+      "tax": null,
+      "discount": null,
+      "total": 100.0
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "tax",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "discount",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 6.660952,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 4608788300,
+      "load_duration": 37715600,
+      "prompt_eval_count": 567,
+      "eval_count": 190
+    }
+  },
+  {
+    "receipt": "bill2.png",
+    "raw": "{\n  \"vendor\": \"Metro Cafe\",\n  \"date\": \"2026-12-02\",\n  \"receipt_number\": \"DEMO-002\",\n  \"currency\": \"INR\",\n  \"items\": [\n    {\n      \"name\": \"Coffee\",\n      \"quantity\": 2,\n      \"unit_price\": null,\n      \"amount\": 120.0\n    },\n    {\n      \"name\": \"Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": null,\n      \"amount\": 90.0\n    }\n  ],\n  \"subtotal\": null,\n  \"tax\": null,\n  \"discount\": null,\n  \"total\": 210.0\n}",
+    "normalized": {
+      "vendor": "Metro Cafe",
+      "date": "2026-12-02",
+      "receipt_number": "DEMO-002",
+      "currency": "INR",
+      "items": [
+        {
+          "name": "Coffee",
+          "quantity": 2.0,
+          "unit_price": null,
+          "amount": 120.0
+        },
+        {
+          "name": "Sandwich",
+          "quantity": 1.0,
+          "unit_price": null,
+          "amount": 90.0
+        }
+      ],
+      "subtotal": null,
+      "tax": null,
+      "discount": null,
+      "total": 210.0
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "subtotal",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "tax",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "discount",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.0.unit_price",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.1.unit_price",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 6.499527,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 4463379400,
+      "load_duration": 33037100,
+      "prompt_eval_count": 567,
+      "eval_count": 176
+    }
+  },
+  {
+    "receipt": "bill3.png",
+    "raw": "{\n  \"vendor\": \"City Stationery\",\n  \"date\": \"2026-12-03\",\n  \"receipt_number\": \"DEMO-003\",\n  \"currency\": \"INR\",\n  \"items\": [\n    {\n      \"name\": \"Notebook\",\n      \"quantity\": 3,\n      \"unit_price\": null,\n      \"amount\": 150.0\n    },\n    {\n      \"name\": \"Pen\",\n      \"quantity\": 2,\n      \"unit_price\": null,\n      \"amount\": 30.0\n    },\n    {\n      \"name\": \"Folder\",\n      \"quantity\": 1,\n      \"unit_price\": null,\n      \"amount\": 45.0\n    }\n  ],\n  \"subtotal\": 225.0,\n  \"tax\": null,\n  \"discount\": null,\n  \"total\": 225.0\n}",
+    "normalized": {
+      "vendor": "City Stationery",
+      "date": "2026-12-03",
+      "receipt_number": "DEMO-003",
+      "currency": "INR",
+      "items": [
+        {
+          "name": "Notebook",
+          "quantity": 3.0,
+          "unit_price": null,
+          "amount": 150.0
+        },
+        {
+          "name": "Pen",
+          "quantity": 2.0,
+          "unit_price": null,
+          "amount": 30.0
+        },
+        {
+          "name": "Folder",
+          "quantity": 1.0,
+          "unit_price": null,
+          "amount": 45.0
+        }
+      ],
+      "subtotal": 225.0,
+      "tax": null,
+      "discount": null,
+      "total": 225.0
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "tax",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "discount",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.0.unit_price",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.1.unit_price",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.2.unit_price",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 7.576807,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 5538405100,
+      "load_duration": 37162800,
+      "prompt_eval_count": 567,
+      "eval_count": 222
+    }
+  },
+  {
+    "receipt": "bill4.png",
+    "raw": "{\n  \"vendor\": \"Green Mart\",\n  \"date\": \"2026-12-04\",\n  \"receipt_number\": \"DEMO-004\",\n  \"currency\": \"INR\",\n  \"items\": [\n    {\n      \"name\": \"Rice\",\n      \"quantity\": 1,\n      \"unit_price\": 240.0,\n      \"amount\": 240.0\n    },\n    {\n      \"name\": \"Oil\",\n      \"quantity\": 2,\n      \"unit_price\": 130.0,\n      \"amount\": 260.0\n    }\n  ],\n  \"subtotal\": 500.0,\n  \"tax\": null,\n  \"discount\": null,\n  \"total\": 500.0\n}",
+    "normalized": {
+      "vendor": "Green Mart",
+      "date": "2026-12-04",
+      "receipt_number": "DEMO-004",
+      "currency": "INR",
+      "items": [
+        {
+          "name": "Rice",
+          "quantity": 1.0,
+          "unit_price": 240.0,
+          "amount": 240.0
+        },
+        {
+          "name": "Oil",
+          "quantity": 2.0,
+          "unit_price": 130.0,
+          "amount": 260.0
+        }
+      ],
+      "subtotal": 500.0,
+      "tax": null,
+      "discount": null,
+      "total": 500.0
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "tax",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "discount",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 6.751214,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 4709138300,
+      "load_duration": 41008800,
+      "prompt_eval_count": 605,
+      "eval_count": 192
+    }
+  },
+  {
+    "receipt": "bill5.png",
+    "raw": "{\n  \"vendor\": \"Sunrise Diner\",\n  \"date\": \"2026-12-05\",\n  \"receipt_number\": \"DEMO-005\",\n  \"currency\": \"INR\",\n  \"items\": [\n    {\n      \"name\": \"Idli\",\n      \"quantity\": 2,\n      \"unit_price\": null,\n      \"amount\": 80.0\n    },\n    {\n      \"name\": \"Tea\",\n      \"quantity\": 3,\n      \"unit_price\": null,\n      \"amount\": 45.0\n    }\n  ],\n  \"subtotal\": null,\n  \"tax\": null,\n  \"discount\": null,\n  \"total\": 125.0\n}",
+    "normalized": {
+      "vendor": "Sunrise Diner",
+      "date": "2026-12-05",
+      "receipt_number": "DEMO-005",
+      "currency": "INR",
+      "items": [
+        {
+          "name": "Idli",
+          "quantity": 2.0,
+          "unit_price": null,
+          "amount": 80.0
+        },
+        {
+          "name": "Tea",
+          "quantity": 3.0,
+          "unit_price": null,
+          "amount": 45.0
+        }
+      ],
+      "subtotal": null,
+      "tax": null,
+      "discount": null,
+      "total": 125.0
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "subtotal",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "tax",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "discount",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.0.unit_price",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.1.unit_price",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 6.710946,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 4665740200,
+      "load_duration": 131424500,
+      "prompt_eval_count": 567,
+      "eval_count": 178
+    }
+  },
+  {
+    "receipt": "bill6.png",
+    "raw": "{\n  \"vendor\": \"Harbor Bistro\",\n  \"date\": \"2026-12-06\",\n  \"receipt_number\": \"DEMO-006\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Pasta\",\n      \"quantity\": 2,\n      \"unit_price\": 12.5,\n      \"amount\": 25.0\n    },\n    {\n      \"name\": \"Soup\",\n      \"quantity\": 1,\n      \"unit_price\": 6.5,\n      \"amount\": 6.5\n    },\n    {\n      \"name\": \"Tea\",\n      \"quantity\": 2,\n      \"unit_price\": 2.5,\n      \"amount\": 5.0\n    }\n  ],\n  \"subtotal\": 36.5,\n  \"tax\": 2.92,\n  \"discount\": 3.0,\n  \"total\": 36.42\n}",
+    "normalized": {
+      "vendor": "Harbor Bistro",
+      "date": "2026-12-06",
+      "receipt_number": "DEMO-006",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Pasta",
+          "quantity": 2.0,
+          "unit_price": 12.5,
+          "amount": 25.0
+        },
+        {
+          "name": "Soup",
+          "quantity": 1.0,
+          "unit_price": 6.5,
+          "amount": 6.5
+        },
+        {
+          "name": "Tea",
+          "quantity": 2.0,
+          "unit_price": 2.5,
+          "amount": 5.0
+        }
+      ],
+      "subtotal": 36.5,
+      "tax": 2.92,
+      "discount": 3.0,
+      "total": 36.42
+    },
+    "validation_issues": [],
+    "error": null,
+    "inference_seconds": 7.787916,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 5741465300,
+      "load_duration": 64673200,
+      "prompt_eval_count": 668,
+      "eval_count": 235
+    }
+  },
+  {
+    "receipt": "bill7.png",
+    "raw": "{\n  \"vendor\": \"Orchard Grocery\",\n  \"date\": \"2026-12-07\",\n  \"receipt_number\": \"DEMO-007\",\n  \"currency\": \"EUR\",\n  \"items\": [\n    {\n      \"name\": \"Apples kg\",\n      \"quantity\": 1.5,\n      \"unit_price\": 2.4,\n      \"amount\": 3.6\n    },\n    {\n      \"name\": \"Yogurt\",\n      \"quantity\": 3,\n      \"unit_price\": 1.2,\n      \"amount\": 3.6\n    },\n    {\n      \"name\": \"Pears kg\",\n      \"quantity\": 0.5,\n      \"unit_price\": 4.0,\n      \"amount\": 2.0\n    }\n  ],\n  \"subtotal\": 9.2,\n  \"tax\": null,\n  \"discount\": 1.2,\n  \"total\": 8.0\n}",
+    "normalized": {
+      "vendor": "Orchard Grocery",
+      "date": "2026-12-07",
+      "receipt_number": "DEMO-007",
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Apples kg",
+          "quantity": 1.5,
+          "unit_price": 2.4,
+          "amount": 3.6
+        },
+        {
+          "name": "Yogurt",
+          "quantity": 3.0,
+          "unit_price": 1.2,
+          "amount": 3.6
+        },
+        {
+          "name": "Pears kg",
+          "quantity": 0.5,
+          "unit_price": 4.0,
+          "amount": 2.0
+        }
+      ],
+      "subtotal": 9.2,
+      "tax": null,
+      "discount": 1.2,
+      "total": 8.0
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "tax",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 7.748319,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 5719349000,
+      "load_duration": 34805200,
+      "prompt_eval_count": 668,
+      "eval_count": 235
+    }
+  },
+  {
+    "receipt": "bill8.png",
+    "raw": "{\n  \"vendor\": \"Maple Bakery\",\n  \"date\": \"2026-12-08\",\n  \"receipt_number\": \"DEMO-008\",\n  \"currency\": \"CAD\",\n  \"items\": [\n    {\n      \"name\": \"Bagel\",\n      \"quantity\": 3,\n      \"unit_price\": 2.0,\n      \"amount\": 6.0\n    },\n    {\n      \"name\": \"Muffin\",\n      \"quantity\": 2,\n      \"unit_price\": 3.0,\n      \"amount\": 6.0\n    },\n    {\n      \"name\": \"Tea\",\n      \"quantity\": 1,\n      \"unit_price\": 2.5,\n      \"amount\": 2.5\n    }\n  ],\n  \"subtotal\": 14.5,\n  \"tax\": 0.73,\n  \"discount\": null,\n  \"total\": 15.23\n}",
+    "normalized": {
+      "vendor": "Maple Bakery",
+      "date": "2026-12-08",
+      "receipt_number": "DEMO-008",
+      "currency": "CAD",
+      "items": [
+        {
+          "name": "Bagel",
+          "quantity": 3.0,
+          "unit_price": 2.0,
+          "amount": 6.0
+        },
+        {
+          "name": "Muffin",
+          "quantity": 2.0,
+          "unit_price": 3.0,
+          "amount": 6.0
+        },
+        {
+          "name": "Tea",
+          "quantity": 1.0,
+          "unit_price": 2.5,
+          "amount": 2.5
+        }
+      ],
+      "subtotal": 14.5,
+      "tax": 0.73,
+      "discount": null,
+      "total": 15.23
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "discount",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 7.713215,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 5659186700,
+      "load_duration": 39422800,
+      "prompt_eval_count": 668,
+      "eval_count": 232
+    }
+  },
+  {
+    "receipt": "bill9.png",
+    "raw": "{\n  \"vendor\": \"Cedar Supply\",\n  \"date\": \"2026-12-09\",\n  \"receipt_number\": \"DEMO-009\",\n  \"currency\": \"GBP\",\n  \"items\": [\n    {\n      \"name\": \"Tape\",\n      \"quantity\": 2,\n      \"unit_price\": 4.0,\n      \"amount\": 8.0\n    },\n    {\n      \"name\": \"Marker\",\n      \"quantity\": 4,\n      \"unit_price\": 1.5,\n      \"amount\": 6.0\n    },\n    {\n      \"name\": \"Labels\",\n      \"quantity\": 1,\n      \"unit_price\": 3.0,\n      \"amount\": 3.0\n    }\n  ],\n  \"subtotal\": 17.0,\n  \"tax\": 3.4,\n  \"discount\": null,\n  \"total\": 20.4\n}",
+    "normalized": {
+      "vendor": "Cedar Supply",
+      "date": "2026-12-09",
+      "receipt_number": "DEMO-009",
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "Tape",
+          "quantity": 2.0,
+          "unit_price": 4.0,
+          "amount": 8.0
+        },
+        {
+          "name": "Marker",
+          "quantity": 4.0,
+          "unit_price": 1.5,
+          "amount": 6.0
+        },
+        {
+          "name": "Labels",
+          "quantity": 1.0,
+          "unit_price": 3.0,
+          "amount": 3.0
+        }
+      ],
+      "subtotal": 17.0,
+      "tax": 3.4,
+      "discount": null,
+      "total": 20.4
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "discount",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 7.793256,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 5768163000,
+      "load_duration": 60810200,
+      "prompt_eval_count": 852,
+      "eval_count": 227
+    }
+  },
+  {
+    "receipt": "bill10.png",
+    "raw": "{\n  \"vendor\": \"Corner Lunch\",\n  \"date\": \"2023-10-15\",\n  \"receipt_number\": \"SYNTHETIC TEST RECEIPT\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Noodles\",\n      \"quantity\": 8.5,\n      \"unit_price\": null,\n      \"amount\": 8.5\n    },\n    {\n      \"name\": \"Lemonade\",\n      \"quantity\": 2.5,\n      \"unit_price\": null,\n      \"amount\": 2.5\n    }\n  ],\n  \"subtotal\": null,\n  \"tax\": null,\n  \"discount\": null,\n  \"total\": 11.0\n}",
+    "normalized": {
+      "vendor": "Corner Lunch",
+      "date": "2023-10-15",
+      "receipt_number": "SYNTHETIC TEST RECEIPT",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Noodles",
+          "quantity": 8.5,
+          "unit_price": null,
+          "amount": 8.5
+        },
+        {
+          "name": "Lemonade",
+          "quantity": 2.5,
+          "unit_price": null,
+          "amount": 2.5
+        }
+      ],
+      "subtotal": null,
+      "tax": null,
+      "discount": null,
+      "total": 11.0
+    },
+    "validation_issues": [
+      {
+        "code": "missing_value",
+        "field": "subtotal",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "tax",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "discount",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.0.unit_price",
+        "message": "Missing or unreadable"
+      },
+      {
+        "code": "missing_value",
+        "field": "items.1.unit_price",
+        "message": "Missing or unreadable"
+      }
+    ],
+    "error": null,
+    "inference_seconds": 6.856959,
+    "ollama_response": {
+      "model": "qwen3.5:2b",
+      "done_reason": "stop",
+      "total_duration": 4799338800,
+      "load_duration": 21641000,
+      "prompt_eval_count": 668,
+      "eval_count": 179
+    }
+  }
+]

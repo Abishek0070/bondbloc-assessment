@@ -1,0 +1,272 @@
+{
+  "bill1.png": {
+    "vendor": "ABC Supermarket",
+    "date": "2026-12-01",
+    "items": [
+      {
+        "name": "Milk",
+        "quantity": 2,
+        "amount": 60,
+        "unit_price": null
+      },
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "amount": 40,
+        "unit_price": null
+      }
+    ],
+    "total": 100,
+    "currency": "INR",
+    "receipt_number": "DEMO-001",
+    "subtotal": null,
+    "tax": null,
+    "discount": null
+  },
+  "bill2.png": {
+    "vendor": "Metro Cafe",
+    "date": "2026-12-02",
+    "items": [
+      {
+        "name": "Coffee",
+        "quantity": 2,
+        "amount": 120,
+        "unit_price": null
+      },
+      {
+        "name": "Sandwich",
+        "quantity": 1,
+        "amount": 90,
+        "unit_price": null
+      }
+    ],
+    "total": 210,
+    "currency": "INR",
+    "receipt_number": "DEMO-002",
+    "subtotal": null,
+    "tax": null,
+    "discount": null
+  },
+  "bill3.png": {
+    "vendor": "City Stationery",
+    "date": "2026-12-03",
+    "items": [
+      {
+        "name": "Notebook",
+        "quantity": 3,
+        "amount": 150,
+        "unit_price": null
+      },
+      {
+        "name": "Pen",
+        "quantity": 2,
+        "amount": 30,
+        "unit_price": null
+      },
+      {
+        "name": "Folder",
+        "quantity": 1,
+        "amount": 45,
+        "unit_price": null
+      }
+    ],
+    "total": 225,
+    "currency": "INR",
+    "receipt_number": "DEMO-003",
+    "subtotal": null,
+    "tax": null,
+    "discount": null
+  },
+  "bill4.png": {
+    "vendor": "Green Mart",
+    "date": "2026-12-04",
+    "items": [
+      {
+        "name": "Rice",
+        "quantity": 1,
+        "amount": 240,
+        "unit_price": null
+      },
+      {
+        "name": "Oil",
+        "quantity": 2,
+        "amount": 260,
+        "unit_price": null
+      }
+    ],
+    "total": 500,
+    "currency": "INR",
+    "receipt_number": "DEMO-004",
+    "subtotal": null,
+    "tax": null,
+    "discount": null
+  },
+  "bill5.png": {
+    "vendor": "Sunrise Diner",
+    "date": "2026-12-05",
+    "items": [
+      {
+        "name": "Idli",
+        "quantity": 2,
+        "amount": 80,
+        "unit_price": null
+      },
+      {
+        "name": "Tea",
+        "quantity": 3,
+        "amount": 45,
+        "unit_price": null
+      }
+    ],
+    "total": 125,
+    "currency": "INR",
+    "receipt_number": "DEMO-005",
+    "subtotal": null,
+    "tax": null,
+    "discount": null
+  },
+  "bill6.png": {
+    "vendor": "Harbor Bistro",
+    "date": "2026-12-06",
+    "receipt_number": "DEMO-006",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Pasta",
+        "quantity": 2,
+        "unit_price": 12.5,
+        "amount": 25
+      },
+      {
+        "name": "Soup",
+        "quantity": 1,
+        "unit_price": 6.5,
+        "amount": 6.5
+      },
+      {
+        "name": "Tea",
+        "quantity": 2,
+        "unit_price": 2.5,
+        "amount": 5
+      }
+    ],
+    "subtotal": 36.5,
+    "tax": 2.92,
+    "discount": 3,
+    "total": 36.42
+  },
+  "bill7.png": {
+    "vendor": "Orchard Grocery",
+    "date": "2026-12-07",
+    "receipt_number": "DEMO-007",
+    "currency": "EUR",
+    "items": [
+      {
+        "name": "Apples kg",
+        "quantity": 1.5,
+        "unit_price": 2.4,
+        "amount": 3.6
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 3,
+        "unit_price": 1.2,
+        "amount": 3.6
+      },
+      {
+        "name": "Pears kg",
+        "quantity": 0.5,
+        "unit_price": 4,
+        "amount": 2
+      }
+    ],
+    "subtotal": 9.2,
+    "tax": null,
+    "discount": 1.2,
+    "total": 8
+  },
+  "bill8.png": {
+    "vendor": "Maple Bakery",
+    "date": "2026-12-08",
+    "receipt_number": "DEMO-008",
+    "currency": "CAD",
+    "items": [
+      {
+        "name": "Bagel",
+        "quantity": 3,
+        "unit_price": 2,
+        "amount": 6
+      },
+      {
+        "name": "Muffin",
+        "quantity": 2,
+        "unit_price": 3,
+        "amount": 6
+      },
+      {
+        "name": "Tea",
+        "quantity": 1,
+        "unit_price": 2.5,
+        "amount": 2.5
+      }
+    ],
+    "subtotal": 14.5,
+    "tax": 0.73,
+    "discount": null,
+    "total": 15.23
+  },
+  "bill9.png": {
+    "vendor": "Cedar Supply",
+    "date": "2026-12-09",
+    "receipt_number": "DEMO-009",
+    "currency": "GBP",
+    "items": [
+      {
+        "name": "Tape",
+        "quantity": 2,
+        "unit_price": 4,
+        "amount": 8
+      },
+      {
+        "name": "Marker",
+        "quantity": 4,
+        "unit_price": 1.5,
+        "amount": 6
+      },
+      {
+        "name": "Labels",
+        "quantity": 1,
+        "unit_price": 3,
+        "amount": 3
+      }
+    ],
+    "subtotal": 17,
+    "tax": 3.4,
+    "discount": null,
+    "total": 20.4
+  },
+  "bill10.png": {
+    "vendor": "Corner Lunch",
+    "date": null,
+    "receipt_number": null,
+    "currency": null,
+    "items": [
+      {
+        "name": "Noodles",
+        "quantity": null,
+        "unit_price": null,
+        "amount": 8.5
+      },
+      {
+        "name": "Lemonade",
+        "quantity": null,
+        "unit_price": null,
+        "amount": 2.5
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "discount": null,
+    "total": 11
+  }
+}

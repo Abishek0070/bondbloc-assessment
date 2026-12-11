@@ -1,0 +1,449 @@
+{
+  "model": {
+    "tag": "qwen3.5:2b",
+    "digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+    "details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "1.9B",
+      "quantization_level": "Q8_0",
+      "context_length": 262144,
+      "embedding_length": 2048,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "ollama_version": "0.40.21"
+  },
+  "environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.15",
+    "pydantic": "2.13.4",
+    "pillow": "12.2.0",
+    "ollama_endpoint": "http://localhost:11434",
+    "nvidia_gpu_name_memory_driver": [
+      "NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144 MiB, 581.86"
+    ],
+    "ollama_active_models_at_end": [
+      {
+        "name": "qwen3.5:2b",
+        "digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+        "size": 2364475963,
+        "size_vram": 2364475963,
+        "context_length": 4096
+      }
+    ]
+  },
+  "configuration": {
+    "stream": false,
+    "think": false,
+    "keep_alive": "5m",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    }
+  },
+  "files": 5,
+  "distinct_layouts": 4,
+  "mean_inference_seconds": 8.3453504,
+  "distinct_correct": {
+    "vendor": 2,
+    "total": 3
+  },
+  "schema_valid": 4,
+  "extraction_failures": 1,
+  "records": [
+    {
+      "file": "istockphoto-1353555259-2048x2048.jpg",
+      "label": "Watermarked template",
+      "sent_format": ".jpg",
+      "included_in_distinct_scores": true,
+      "expected": {
+        "vendor": null,
+        "total": 32.2
+      },
+      "matches": {
+        "vendor": false,
+        "total": false
+      },
+      "raw": null,
+      "normalized": null,
+      "validation_issues": [],
+      "error": "Ollama /api/chat HTTP 400: {\"error\":\"request (4327 tokens) exceeds the available context size (4096 tokens), try increasing it\"}",
+      "inference_seconds": 8.172077,
+      "ollama_response": null,
+      "resize_retry": {
+        "raw": "{\n  \"vendor\": \"null\",\n  \"date\": \"2024-06-10\",\n  \"receipt_number\": \"01234, Lorem ipsum, Dolor, 10/6\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Lorem ipsum\",\n      \"quantity\": 1,\n      \"unit_price\": 2.5,\n      \"amount\": 2.5\n    },\n    {\n      \"name\": \"Dolor sir amet\",\n      \"quantity\": 2,\n      \"unit_price\": 6.25,\n      \"amount\": 12.5\n    },\n    {\n      \"name\": \"Consectetur\",\n      \"quantity\": 2,\n      \"unit_price\": 3.5,\n      \"amount\": 7.0\n    },\n    {\n      \"name\": \"Adipiscing\",\n      \"quantity\": 1,\n      \"unit_price\": 4.7,\n      \"amount\": 4.7\n    },\n    {\n      \"name\": \"Eiusmod tempor\",\n      \"quantity\": 3,\n      \"unit_price\": 8.1,\n      \"amount\": 24.3\n    },\n    {\n      \"name\": \"Incididunt\",\n      \"quantity\": 1,\n      \"unit_price\": 7.15,\n      \"amount\": 7.15\n    }\n  ],\n  \"subtotal\": 32.2,\n  \"tax\": null,\n  \"discount\": null,\n  \"total\": 32.2\n}",
+        "normalized": {
+          "vendor": "null",
+          "date": "2024-06-10",
+          "receipt_number": "01234, Lorem ipsum, Dolor, 10/6",
+          "currency": "USD",
+          "items": [
+            {
+              "name": "Lorem ipsum",
+              "quantity": 1.0,
+              "unit_price": 2.5,
+              "amount": 2.5
+            },
+            {
+              "name": "Dolor sir amet",
+              "quantity": 2.0,
+              "unit_price": 6.25,
+              "amount": 12.5
+            },
+            {
+              "name": "Consectetur",
+              "quantity": 2.0,
+              "unit_price": 3.5,
+              "amount": 7.0
+            },
+            {
+              "name": "Adipiscing",
+              "quantity": 1.0,
+              "unit_price": 4.7,
+              "amount": 4.7
+            },
+            {
+              "name": "Eiusmod tempor",
+              "quantity": 3.0,
+              "unit_price": 8.1,
+              "amount": 24.3
+            },
+            {
+              "name": "Incididunt",
+              "quantity": 1.0,
+              "unit_price": 7.15,
+              "amount": 7.15
+            }
+          ],
+          "subtotal": 32.2,
+          "tax": null,
+          "discount": null,
+          "total": 32.2
+        },
+        "validation_issues": [
+          {
+            "code": "missing_value",
+            "field": "tax",
+            "message": "Missing or unreadable"
+          },
+          {
+            "code": "missing_value",
+            "field": "discount",
+            "message": "Missing or unreadable"
+          },
+          {
+            "code": "inconsistent_amount",
+            "field": "subtotal",
+            "message": "Sum of line amounts gives 58.15, extracted 32.2"
+          }
+        ],
+        "error": null,
+        "inference_seconds": 11.136481,
+        "ollama_response": {
+          "model": "qwen3.5:2b",
+          "done_reason": "stop",
+          "total_duration": 9089023700,
+          "load_duration": 54470600,
+          "prompt_eval_count": 1255,
+          "eval_count": 376
+        },
+        "sent_format": "PNG",
+        "size": [
+          1024,
+          1024
+        ],
+        "matches": {
+          "vendor": false,
+          "total": true
+        }
+      }
+    },
+    {
+      "file": "istockphoto-1920948845-612x612.jpg",
+      "label": "Photographed invoice",
+      "sent_format": ".jpg",
+      "included_in_distinct_scores": true,
+      "expected": {
+        "vendor": null,
+        "total": 12.0
+      },
+      "matches": {
+        "vendor": false,
+        "total": true
+      },
+      "raw": "{\n  \"vendor\": \"null\",\n  \"date\": \"2024-05-31\",\n  \"receipt_number\": \"1047\",\n  \"currency\": \"RM\",\n  \"items\": [\n    {\n      \"name\": \"MATCHA GELATO SINGLE\",\n      \"quantity\": 1,\n      \"unit_price\": 15.0,\n      \"amount\": 15.0\n    }\n  ],\n  \"subtotal\": 12.0,\n  \"tax\": 0.0,\n  \"discount\": -3.0,\n  \"total\": 12.0\n}",
+      "normalized": {
+        "vendor": "null",
+        "date": "2024-05-31",
+        "receipt_number": "1047",
+        "currency": "RM",
+        "items": [
+          {
+            "name": "MATCHA GELATO SINGLE",
+            "quantity": 1.0,
+            "unit_price": 15.0,
+            "amount": 15.0
+          }
+        ],
+        "subtotal": 12.0,
+        "tax": 0.0,
+        "discount": -3.0,
+        "total": 12.0
+      },
+      "validation_issues": [
+        {
+          "code": "invalid_currency",
+          "field": "currency",
+          "message": "Expected a three-letter currency code"
+        },
+        {
+          "code": "inconsistent_amount",
+          "field": "subtotal",
+          "message": "Sum of line amounts gives 15.0, extracted 12.0"
+        },
+        {
+          "code": "inconsistent_amount",
+          "field": "total",
+          "message": "Subtotal + tax - discount (unavailable adjustments assumed zero for this check) gives 15.0, extracted 12.0"
+        }
+      ],
+      "error": null,
+      "inference_seconds": 5.886588,
+      "ollama_response": {
+        "model": "qwen3.5:2b",
+        "done_reason": "stop",
+        "total_duration": 3840610200,
+        "load_duration": 30558500,
+        "prompt_eval_count": 459,
+        "eval_count": 148
+      }
+    },
+    {
+      "file": "realistic-receipt-template_23-2147938550.avif",
+      "label": "Shop Name (AVIF)",
+      "sent_format": ".png",
+      "included_in_distinct_scores": true,
+      "expected": {
+        "vendor": "SHOP NAME",
+        "total": 16.5
+      },
+      "matches": {
+        "vendor": true,
+        "total": true
+      },
+      "raw": "{\n  \"vendor\": \"SHOP NAME\",\n  \"date\": \"2023-12-25\",\n  \"receipt_number\": \"null\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Lorem\",\n      \"quantity\": 1,\n      \"unit_price\": 1.1,\n      \"amount\": 1.1\n    },\n    {\n      \"name\": \"Ipsum\",\n      \"quantity\": 1,\n      \"unit_price\": 2.2,\n      \"amount\": 2.2\n    },\n    {\n      \"name\": \"Dolor sit amet\",\n      \"quantity\": 1,\n      \"unit_price\": 3.3,\n      \"amount\": 3.3\n    },\n    {\n      \"name\": \"Consectetur\",\n      \"quantity\": 1,\n      \"unit_price\": 4.4,\n      \"amount\": 4.4\n    },\n    {\n      \"name\": \"Adipiscing elit\",\n      \"quantity\": 1,\n      \"unit_price\": 5.5,\n      \"amount\": 5.5\n    }\n  ],\n  \"subtotal\": 16.5,\n  \"tax\": 20.0,\n  \"discount\": 3.5,\n  \"total\": 16.5\n}",
+      "normalized": {
+        "vendor": "SHOP NAME",
+        "date": "2023-12-25",
+        "receipt_number": "null",
+        "currency": "USD",
+        "items": [
+          {
+            "name": "Lorem",
+            "quantity": 1.0,
+            "unit_price": 1.1,
+            "amount": 1.1
+          },
+          {
+            "name": "Ipsum",
+            "quantity": 1.0,
+            "unit_price": 2.2,
+            "amount": 2.2
+          },
+          {
+            "name": "Dolor sit amet",
+            "quantity": 1.0,
+            "unit_price": 3.3,
+            "amount": 3.3
+          },
+          {
+            "name": "Consectetur",
+            "quantity": 1.0,
+            "unit_price": 4.4,
+            "amount": 4.4
+          },
+          {
+            "name": "Adipiscing elit",
+            "quantity": 1.0,
+            "unit_price": 5.5,
+            "amount": 5.5
+          }
+        ],
+        "subtotal": 16.5,
+        "tax": 20.0,
+        "discount": 3.5,
+        "total": 16.5
+      },
+      "validation_issues": [
+        {
+          "code": "inconsistent_amount",
+          "field": "total",
+          "message": "Subtotal + tax - discount (unavailable adjustments assumed zero for this check) gives 33.0, extracted 16.5"
+        }
+      ],
+      "error": null,
+      "inference_seconds": 9.397854,
+      "ollama_response": {
+        "model": "qwen3.5:2b",
+        "done_reason": "stop",
+        "total_duration": 7336138000,
+        "load_duration": 38547500,
+        "prompt_eval_count": 760,
+        "eval_count": 317
+      }
+    },
+    {
+      "file": "realistic-receipt-template_23-2147938550.webp",
+      "label": "Shop Name (WebP)",
+      "sent_format": ".png",
+      "included_in_distinct_scores": false,
+      "expected": {
+        "vendor": "SHOP NAME",
+        "total": 16.5
+      },
+      "matches": {
+        "vendor": true,
+        "total": true
+      },
+      "raw": "{\n  \"vendor\": \"SHOP NAME\",\n  \"date\": \"2023-12-25\",\n  \"receipt_number\": \"CASH RECEIPT\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Lorem\",\n      \"quantity\": 1,\n      \"unit_price\": 1.1,\n      \"amount\": 1.1\n    },\n    {\n      \"name\": \"Ipsum\",\n      \"quantity\": 1,\n      \"unit_price\": 2.2,\n      \"amount\": 2.2\n    },\n    {\n      \"name\": \"Dolor sit amet\",\n      \"quantity\": 1,\n      \"unit_price\": 3.3,\n      \"amount\": 3.3\n    },\n    {\n      \"name\": \"Consectetur\",\n      \"quantity\": 1,\n      \"unit_price\": 4.4,\n      \"amount\": 4.4\n    },\n    {\n      \"name\": \"Adipiscing elit\",\n      \"quantity\": 1,\n      \"unit_price\": 5.5,\n      \"amount\": 5.5\n    }\n  ],\n  \"subtotal\": 16.5,\n  \"tax\": 0.0,\n  \"discount\": 0.0,\n  \"total\": 16.5\n}",
+      "normalized": {
+        "vendor": "SHOP NAME",
+        "date": "2023-12-25",
+        "receipt_number": "CASH RECEIPT",
+        "currency": "USD",
+        "items": [
+          {
+            "name": "Lorem",
+            "quantity": 1.0,
+            "unit_price": 1.1,
+            "amount": 1.1
+          },
+          {
+            "name": "Ipsum",
+            "quantity": 1.0,
+            "unit_price": 2.2,
+            "amount": 2.2
+          },
+          {
+            "name": "Dolor sit amet",
+            "quantity": 1.0,
+            "unit_price": 3.3,
+            "amount": 3.3
+          },
+          {
+            "name": "Consectetur",
+            "quantity": 1.0,
+            "unit_price": 4.4,
+            "amount": 4.4
+          },
+          {
+            "name": "Adipiscing elit",
+            "quantity": 1.0,
+            "unit_price": 5.5,
+            "amount": 5.5
+          }
+        ],
+        "subtotal": 16.5,
+        "tax": 0.0,
+        "discount": 0.0,
+        "total": 16.5
+      },
+      "validation_issues": [],
+      "error": null,
+      "inference_seconds": 9.325379,
+      "ollama_response": {
+        "model": "qwen3.5:2b",
+        "done_reason": "stop",
+        "total_duration": 7287586500,
+        "load_duration": 60699600,
+        "prompt_eval_count": 760,
+        "eval_count": 319
+      }
+    },
+    {
+      "file": "receipt-template-collection-with-realistic-design_23-2147928170.avif",
+      "label": "Gourmet Coffee",
+      "sent_format": ".png",
+      "included_in_distinct_scores": true,
+      "expected": {
+        "vendor": "GOURMET COFFEE",
+        "total": 44.61
+      },
+      "matches": {
+        "vendor": true,
+        "total": true
+      },
+      "raw": "{\n  \"vendor\": \"GOURMET COFFEE\",\n  \"date\": \"2019-04-04\",\n  \"receipt_number\": \"11346093268\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"CAPUCCINO\",\n      \"quantity\": 1,\n      \"unit_price\": 5.4,\n      \"amount\": 5.4\n    },\n    {\n      \"name\": \"CHOCOLATE DONUT\",\n      \"quantity\": 1,\n      \"unit_price\": 8.13,\n      \"amount\": 8.13\n    },\n    {\n      \"name\": \"CAESAR SALAD\",\n      \"quantity\": 2,\n      \"unit_price\": 23.38,\n      \"amount\": 46.76\n    },\n    {\n      \"name\": \"ICED TEA\",\n      \"quantity\": 1,\n      \"unit_price\": 4.6,\n      \"amount\": 4.6\n    }\n  ],\n  \"subtotal\": 41.51,\n  \"tax\": 3.1,\n  \"discount\": null,\n  \"total\": 44.61\n}",
+      "normalized": {
+        "vendor": "GOURMET COFFEE",
+        "date": "2019-04-04",
+        "receipt_number": "11346093268",
+        "currency": "USD",
+        "items": [
+          {
+            "name": "CAPUCCINO",
+            "quantity": 1.0,
+            "unit_price": 5.4,
+            "amount": 5.4
+          },
+          {
+            "name": "CHOCOLATE DONUT",
+            "quantity": 1.0,
+            "unit_price": 8.13,
+            "amount": 8.13
+          },
+          {
+            "name": "CAESAR SALAD",
+            "quantity": 2.0,
+            "unit_price": 23.38,
+            "amount": 46.76
+          },
+          {
+            "name": "ICED TEA",
+            "quantity": 1.0,
+            "unit_price": 4.6,
+            "amount": 4.6
+          }
+        ],
+        "subtotal": 41.51,
+        "tax": 3.1,
+        "discount": null,
+        "total": 44.61
+      },
+      "validation_issues": [
+        {
+          "code": "missing_value",
+          "field": "discount",
+          "message": "Missing or unreadable"
+        },
+        {
+          "code": "inconsistent_amount",
+          "field": "subtotal",
+          "message": "Sum of line amounts gives 64.89, extracted 41.51"
+        }
+      ],
+      "error": null,
+      "inference_seconds": 8.944854,
+      "ollama_response": {
+        "model": "qwen3.5:2b",
+        "done_reason": "stop",
+        "total_duration": 6914454100,
+        "load_duration": 58538200,
+        "prompt_eval_count": 760,
+        "eval_count": 299
+      }
+    }
+  ]
+}
